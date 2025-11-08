@@ -1,0 +1,10 @@
+export const SINGLE_ROUTES = "/api/single";
+export const SINGLE_LOCAL_POST = `${SINGLE_ROUTES}/local`;
+export const SINGLE_LOCAL_ALL = `${SINGLE_ROUTES}/local/all`;
+export const SINGLE_CLOUD_POST = `${SINGLE_ROUTES}/cloud`;
+export const SINGLE_CLOUD_ALL = `${SINGLE_ROUTES}/cloud/all`;
+export const MULTIPLE_ROUTES = "/api/multiple";
+export const MULTIPLE_LOCAL_POST = `${MULTIPLE_ROUTES}/local`;
+export const MULTIPLE_LOCAL_ALL = `${MULTIPLE_ROUTES}/local/all`;
+export const MULTIPLE_CLOUD_POST = `${MULTIPLE_ROUTES}/cloud`;
+export const MULTIPLE_CLOUD_ALL = `${MULTIPLE_ROUTES}/cloud/all`;

@@ -1,0 +1,42 @@
+# ======================
+# Node modules (Client + Server)
+# ======================
+client/node_modules/
+server/node_modules/
+
+# ======================
+# Environment files
+# ======================
+client/.env
+server/.env
+.env
+
+# ======================
+# Uploads folder (Local file uploads)
+# ======================
+server/uploads/
+
+# ======================
+# Build / Dist folders (if any)
+# ======================
+client/dist/
+client/build/
+server/dist/
+server/build/
+
+# ======================
+# Log files
+# ======================
+*.log
+
+# ======================
+# OS specific files
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# Editor specific files
+# ======================
+.vscode/
+.idea/
